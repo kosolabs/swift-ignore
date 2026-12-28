@@ -7,7 +7,7 @@ on:
 jobs:
   tests:
     name: Tests
-    runs-on: macos-latest
+    runs-on: ${{ vars.USE_MAC_STANDBY_RUNNERS && 'standby-macos' || 'macos-latest' }}
 
     steps:
     - name: Checkout code
